@@ -1,0 +1,13 @@
+numpy<1.24
+Cython
+cython-bbox
+opencv-python
+scikit-image
+onnx
+onnxruntime
+gdown
+scikit-learn
+lap
+fastapi
+uvicorn
+python-multipart
